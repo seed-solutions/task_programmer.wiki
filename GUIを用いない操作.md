@@ -68,7 +68,8 @@ SSH接続をするとターミナル毎に上記設定をする必要があり�
     ```
 
 2. ゲームパッドを用いてSEED-Moverを操作し、地図が完成するまで走り回る    
-        <img src="https://user-images.githubusercontent.com/12426780/75102914-ef3a0080-5636-11ea-8ecf-549d1c20d217.png" width="50%">
+ゲームパッドでの移動は[こちら](../ゲームパッドの利用方法#移動)を参照してください。    
+    <img src="https://user-images.githubusercontent.com/12426780/75102914-ef3a0080-5636-11ea-8ecf-549d1c20d217.png" width="50%">
 
 3. ロボットターミナルのbyobu上で新規ターミナルを開き(``F2``)、下記コマンドを実行して地図を保存する
     ```
@@ -91,8 +92,8 @@ RViz上の“2D Pose Estimate”を選択し、画面上をクリック＆ドラ
 この時、保存した地図とLiDARの点がおおよそ重なるまで繰り返してください。  
     <img src="https://user-images.githubusercontent.com/12426780/75102966-8901ad80-5637-11ea-9a66-cefb3ef4d624.png" width="50%"> 
 
-4. ゲームパッドを用いてwaypointを登録する 
-
+4. ゲームパッドを用いてwaypointを登録する    
+ゲームパッドでの登録方法は[こちら](../ゲームパッドの利用方法#waypointの設定)を参照してください。   
 5. ロボットターミナルのbyobu上で新規ターミナルを開き（``F2``）、下記コマンドでポイント0へ移動する事を確認する    
     ```
     $ rosrun task_programmer go.py 0

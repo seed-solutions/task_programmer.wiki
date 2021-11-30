@@ -21,10 +21,10 @@ roscoreが起動していないPCを遠隔操作用PC(IP:192.168.0.200)とした
 4. 遠隔操作用PCでROS_MASTER_URIを設定する : ``$ export ROS_MASTER_URI=http://192.168.0.50:11311``
 
 * アプリケーション([jsk_common](https://jsk-common.readthedocs.io/en/latest/jsk_tools/cltools/setup_env_for_ros.html?highlight=rossetip)を使う)
-1. ロボットPCでROS_IPを設定する : ``$ rossetip 182.168.0.50``
+1. ロボットPCでROS_IPを設定する : ``$ rossetip 192.168.0.50``
 2. ロボットPCでroscoreを起動する : ``$ roscore``
-3. 遠隔操作用PCでROS_IPを設定する : ``$ rossetip 182.168.0.200``
-4. 遠隔操作用PCでROS_MASTER_URIを設定する : ``$ rossetmaster 182.168.0.50``
+3. 遠隔操作用PCでROS_IPを設定する : ``$ rossetip 192.168.0.200``
+4. 遠隔操作用PCでROS_MASTER_URIを設定する : ``$ rossetmaster 192.168.0.50``
 
 [操作手順](#操作手順)では、後者を用いた設定について記載します。
 
